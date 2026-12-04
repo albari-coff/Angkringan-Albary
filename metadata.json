@@ -1,0 +1,6 @@
+{
+  "name": "Angkringan Mamakoe",
+  "description": "Aplikasi pemesanan menu dan manajemen operasional Angkringan Mamakoe bertema angkringan malam modern, terintegrasi Supabase dengan kontrol akses Admin dan Pelanggan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
